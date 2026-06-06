@@ -1,0 +1,19 @@
+{
+    "configurations": [
+        {
+            "name": "MSYS2-UCRT64",
+            "includePath": [
+                "${workspaceFolder}/include",
+                "C:/msys64/ucrt64/include",
+                "C:/msys64/ucrt64/include/mysql",
+                "C:/msys64/ucrt64/include/mariadb"
+            ],
+            "defines": ["WIN32_LEAN_AND_MEAN", "NOGDI", "NOUSER"],
+            "forcedInclude": ["C:/msys64/ucrt64/include/stddef.h"],
+            "compilerPath": "C:/msys64/ucrt64/bin/clang.exe",
+            "cStandard": "c11",
+            "intelliSenseMode": "linux-clang-x64"
+        }
+    ],
+    "version": 4
+}
