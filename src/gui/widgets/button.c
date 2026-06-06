@@ -38,8 +38,6 @@ Button button_make_danger(float x, float y, float w, float h, const char *label)
     return b;
 }
 
-/* Standard "Back" button: compact secondary button pinned to the top-right
- * of the content area, consistent across every screen. */
 Button button_make_back(float screen_w) {
     Button b = button_make(screen_w - 124.0f, 22.0f, 100.0f, 36.0f, "< Back");
     b.font_size = THEME_FONT_SIZE_SM;

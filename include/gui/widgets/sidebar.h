@@ -4,7 +4,6 @@
 #define SIDEBAR_LOGOUT (-2)
 #define SIDEBAR_MAX_ITEMS 16
 
-
 typedef struct {
     const char *label;
     const char *icon_path;

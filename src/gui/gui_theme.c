@@ -8,11 +8,8 @@ Font g_font_regular;
 
 
 void theme_load_fonts(void) {
-    /* Both fonts use Roboto-Regular — the UI is regular weight throughout
-       (g_font_bold is kept as a separate handle so existing call sites need
-       no changes, but it renders in the same regular weight). */
     g_font_regular = LoadFontEx("assets/fonts/Roboto-Regular.ttf", 32, NULL, 0);
-    g_font_bold    = LoadFontEx("assets/fonts/Roboto-Regular.ttf", 32, NULL, 0);
+    g_font_bold = LoadFontEx("assets/fonts/Roboto-Regular.ttf", 32, NULL, 0);
 
     if (g_font_regular.texture.id == 0) {
         LOG_WARN("Roboto-Regular.ttf not found, using default font");
